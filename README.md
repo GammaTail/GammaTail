@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Shalin Agrawal! 👋
 
-<!--
-**GammaTail/GammaTail** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **Electronics & Communication Engineering** student at **Delhi Technological University**, graduating in 2027.
 
-Here are some ideas to get you started:
+My work primarily bridges the gap between complex Deep Learning models and practical application. I have research and internship experience developing **GAN-based pipelines** for image enhancement and digitization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Hardware & Verification:**
+As an ECE major, I also possess a strong understanding of **System Verilog**. This allows me to work on hardware description and verification, complementing my high-level software development skills with low-level logic design capabilities.
+
+---
+
+### 🛠 Skills
+
+* **Languages:** C++, Python, JavaScript, HTML, CSS, System Verilog
+* **AI/ML & Computer Vision:** PyTorch, OpenCV, GANs (Pix2PixHD, ESRGAN, FunIE-GAN), Matplotlib
+* **Tools & Platforms:** Git, VSCode, Linux (Ubuntu), PySide6 (GUI)
+* **Problem Solving:** CodeForces Pupil (200+ DSA questions solved)
